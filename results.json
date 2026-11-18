@@ -1,0 +1,67 @@
+{
+  "rows": 1338,
+  "missing_values": 0,
+  "duplicate_rows_removed": 1,
+  "rows_after_cleaning": 1337,
+  "total_charges": 17754185.0,
+  "avg_charge": 13279.0,
+  "median_charge": 9386.0,
+  "avg_smoker": 32050.0,
+  "avg_nonsmoker": 8441.0,
+  "smoker_cost_multiple": 3.8,
+  "smoker_share_members_pct": 20.5,
+  "smoker_share_charges_pct": 49.5,
+  "smoker_ttest_p": 6.3e-103,
+  "smoker_x_obesity": {
+    "smoker=no, bmi30+=False": {
+      "members": 502,
+      "avg_charge": 7977.0
+    },
+    "smoker=no, bmi30+=True": {
+      "members": 561,
+      "avg_charge": 8856.0
+    },
+    "smoker=yes, bmi30+=False": {
+      "members": 129,
+      "avg_charge": 21363.0
+    },
+    "smoker=yes, bmi30+=True": {
+      "members": 145,
+      "avg_charge": 41558.0
+    }
+  },
+  "obese_smoker_vs_nonobese_smoker_multiple": 1.95,
+  "age_charge_corr": 0.298,
+  "nonsmoker_cost_per_year_of_age": 267.0,
+  "region_avg": {
+    "northeast": 13406.0,
+    "northwest": 12451.0,
+    "southeast": 14735.0,
+    "southwest": 12347.0
+  },
+  "cv_r2": {
+    "Linear Regression": 0.739,
+    "Random Forest": 0.852,
+    "Gradient Boosting": 0.85
+  },
+  "best_model": "Random Forest",
+  "holdout_r2": 0.898,
+  "holdout_mae": 2456.0,
+  "baseline_mae_median": 9294.0,
+  "mae_reduction_pct": 73.6,
+  "linear_holdout_r2": 0.807,
+  "driver_importance": {
+    "smoker": 1.419,
+    "bmi": 0.242,
+    "age": 0.157,
+    "children": 0.01,
+    "region": 0.001,
+    "sex": -0.001
+  },
+  "top3_share_of_importance_pct": 99.4,
+  "high_cost_threshold": 20269.0,
+  "high_cost_auc": 0.944,
+  "high_cost_precision_top20_pct": 90.7,
+  "high_cost_recall_top20_pct": 83.1,
+  "high_cost_share_of_charges_pct": 51.7
+}

@@ -18,5 +18,12 @@ What drives annual medical charges, and can we flag likely high-cost members ear
 - **Drivers:** smoking, BMI, and age account for 99% of model feature importance (permutation importance).
 - **High-cost members:** the top 20% of members (charges of $20,269+) drive 51.7% of all charges. Flagging the 20% of members the model scores highest catches 83% of high-cost members with 91% precision (AUC 0.94).
 
+## Assumptions and limitations
+- **Public sample data:** this is a 1,337-member Kaggle dataset, not a real health plan's claims, so results may not generalize to a specific population.
+- **Limited features:** only age, sex, BMI, children, smoker status, and region are available. There are no diagnoses, claims history, or plan details, which a real cost model would need.
+- **Association, not causation:** the analysis shows which factors are linked to higher charges, not what causes them.
+- **High-cost cutoff:** "high-cost" is defined as the top 20% of charges ($20,269+). A different cutoff would change precision and recall.
+- **Fairness and privacy:** the data has no personal identifiers. Sex and region are model inputs, so any real use should first check that predictions are fair across groups.
+
 ## Why it matters for a health plan
 Targeting smoking-cessation and weight-management programs at the small group of high-risk members could address about half of total plan spend.
